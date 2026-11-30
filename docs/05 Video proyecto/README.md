@@ -27,6 +27,7 @@ El video no está incluido en este paquete: debe grabarse sobre la aplicación d
 
 Consulta los dos guiones:
 
+- ENLACE YT: https://youtu.be/pxJL67tECGw 
 - [`guion-video-5-minutos.md`](guion-video-5-minutos.md): texto hablado y acciones para el MP4 obligatorio.
 - [`guion-sustentacion-20-minutos.md`](guion-sustentacion-20-minutos.md): presentación en vivo, 10 minutos de gestión/cierre y 10 minutos de demostración técnica.
 
